@@ -1,5 +1,7 @@
 # ofxClipper2
 
+![preview](example-polygonClipping/preview.png) 
+
 An [openFrameworks](https://openframeworks.cc/) addon wrapping [Clipper2](https://github.com/AngusJohnson/Clipper2), a library for polygon clipping, offsetting, and triangulation.
 
 ## Installation
